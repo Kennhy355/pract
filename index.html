@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <label for="blabla">Username: </label>
+    <input type="text" id="tests">
+    <button onclick="getInputValue();">Submit</button>
+    <p id="haha">--------</p>
+
+
+    <script src="script.js"></script>
+    <script>    
+    function getInputValue() {
+        
+        let inputVal = document.getElementById("tests").value;
+       
+        document.getElementById("haha").innerHTML = inputVal;
+       
+    }
+        </script>
+    </body>
+
+</html>
