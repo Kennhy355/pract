@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form>
+    <label for="name">Username: </label>
+    <input type="text" id="name"><br><br>
+
+    <label for="password">Password:    </label>
+    <input type="password" id="password"><br><br>
+    
+    <button type="button" onclick="getInputValue();">Submit</button>
+    <p id="result">--------</p>
+     <p id="result2">--------</p>
+    </form>
+
+
+    <script>    
+        function getInputValue() {
+            let nameInput = document.getElementById("name").value;
+            let passWordInput = document.getElementById("password").value;
+            
+            document.getElementById("result").innerHTML = "username: " + nameInput;
+           document.getElementById("result2").innerHTML = "password: " + passWordInput; 
+        }
+    </script>
+</body>
+</html>
