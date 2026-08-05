@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <input id="name">
+<input id="email">
+<input id="password">
+
+<button type="button" onclick="getInputValues()">
+    Trigger Alert
+</button>
+    <dialog id="myModal">
+        <h1>Your Profile</h1>
+           <p><strong>Name:</strong> <span id="displayName"></span></p>
+           <p><strong>Email:</strong> <span id="displayEmail"></span></p>
+           <p><strong>Password:</strong> <span id="displayPassword"></span></p>
+
+           <button id="closeBtn" >Close</button>
+    </dialog>
+    
+
+
+   
+</body>
+ <script>
+        const modal = document.getElementById('myModal');
+
+        function getInputValues() {
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const password = document.getElementById('password').value;
+
+            // Display the input values in the modal
+            document.getElementById('displayName').textContent = name;
+            document.getElementById('displayEmail').textContent = email;
+            document.getElementById('displayPassword').textContent = password;
+
+            modal.showModal(); 
+
+
+        }
+
+        document.getElementById("closeBtn").addEventListener("click", () => {
+    modal.close();
+});
+    </script>
+</html>
